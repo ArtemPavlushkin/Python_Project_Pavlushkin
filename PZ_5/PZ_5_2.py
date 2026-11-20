@@ -18,3 +18,4 @@ b2 = randint(0,10)
 c2 = randint(0,10)
 print("второй набор",a2,b2,c2)
 print(ShiftLeft3(a1,b1,c1),ShiftLeft3(a2,b2,c2))
+#всё работает

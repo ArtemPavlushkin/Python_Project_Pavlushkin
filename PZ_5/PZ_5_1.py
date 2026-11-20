@@ -21,3 +21,4 @@ while True:
     except ValueError:
         print("Ошибка данных!")
 print(vichitanie_summi(t))
+#почти работает
