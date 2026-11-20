@@ -14,5 +14,10 @@ def vichitanie_summi(n):
         n = n - summa_ts
         i = i + 1
     return i
-t = int(input("Введите число: "))
-print(vichitanie_summi(t))#hdjhvjxhkfhbkjf
+while True:
+    try:
+        t = int(input("Введите число: "))
+        break
+    except ValueError:
+        print("Ошибка данных!")
+print(vichitanie_summi(t))
